@@ -1,0 +1,20 @@
+Sara,Smith,20,9701234567,44600,Joohn Smith,Headache and Fever
+Mike,Jones,37,9755555123,55415,Joohn Smith,Chest Pain
+David,Williams,45,9712345678,63351,Joohn Smith,Back Pain
+Emma,Johnson,28,9798765432,12345,Jone Smith,Cold and Cough
+Aarav,Shrestha,8,9841234567,44600,Jone Smith,Childhood Asthma
+Priya,Adhikari,33,9852345678,10100,Jone Carlos,Heart Palpitations
+Rajan,Maharjan,41,9812345679,22200,Rajesh Sharma,Knee Pain
+Sunita,KC,29,9801234568,33300,Sita Thapa,Migraine
+Bikash,Tamang,55,9867891234,44400,Binod Gurung,Stomach Cancer
+Anita,Rana,48,9856789012,55500,Priya Poudel,Digestive Issues
+Dipak,Magar,62,9845678901,66600,Anup Bhandari,Chronic Cough
+Gita,Limbu,35,9834567890,77700,Maya Rai,Depression
+Hari,Basnet,27,9823456789,88800,Joohn Smith,Viral Infection
+Suman,Thakuri,43,9812345670,99900,Jone Carlos,Angina
+Kamala,Ghimire,31,9801234569,11100,Jone Smith,Child Fever
+Bishnu,Koshi,19,9890123456,22200,None,Acne
+Ramesh,Neupane,56,9881234567,33300,None,Diabetes
+Sarita,Bhattarai,24,9872345678,44400,None,Anxiety
+Nabin,Pandey,67,9863456789,55500,None,Arthritis
+Laxmi,Acharya,39,9854567890,66600,None,Thyroid Issues

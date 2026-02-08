@@ -1,0 +1,10 @@
+John,Smith,Internal Med.,45,9841234567,44600,Kathmandu Nepal
+Maddy,Smith,Pediatrics,38,9851234167,44700,Lalitpur Nepal
+Jone,Smith,Cardiology,52,9801234567,44800,Bhaktapur Nepal
+Jone,Carlos,Orthopedics,41,9812345678,33700,Pokhara Nepal
+Priya,Poudel,Neurology,36,9823456789,44600,Baneshwor Kathmandu
+Sita,Thapa,Dermatology,33,9834567890,44700,Jawalakhel Lalitpur
+Rajesh,Sharma,General Surgery,48,9845678901,44600,Thamel Kathmandu
+Binod,Gurung,ENT,39,9856789012,33700,Lakeside Pokhara
+Maya,Rai,Gynecology,44,9867890123,56300,Dharan Nepal
+Anup,Bhandari,Psychiatry,37,9878901234,32900,Butwal Nepal
